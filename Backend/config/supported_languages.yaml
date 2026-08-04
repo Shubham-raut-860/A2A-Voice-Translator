@@ -1,0 +1,434 @@
+# Supported Language Pairs — Cohere Aya Translation Service
+#
+# Cohere Aya Expanse 32B supports 101 languages.
+# All pairs route through c4ai-aya-expanse-32b.
+#
+# direction: "primary"   = high priority (tested, prompt-tuned)
+#            "secondary" = supported but not priority-tested
+
+allowed_models:
+  - c4ai-aya-23-8b
+  - c4ai-aya-23-35b
+  - c4ai-aya-expanse-8b
+  - c4ai-aya-expanse-32b
+
+pairs:
+  # ── English ↔ Hindi ──────────────────────────────────────────────────────────
+  - source_lang: hi
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Hindi → English"
+    direction: primary
+  - source_lang: en
+    target_lang: hi
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Hindi"
+    direction: primary
+
+  # ── English ↔ Marathi ────────────────────────────────────────────────────────
+  - source_lang: mr
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Marathi → English"
+    direction: primary
+  - source_lang: en
+    target_lang: mr
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Marathi"
+    direction: primary
+
+  # ── English ↔ Telugu ────────────────────────────────────────────────────────
+  - source_lang: te
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Telugu → English"
+    direction: primary
+  - source_lang: en
+    target_lang: te
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Telugu"
+    direction: primary
+
+  # ── English ↔ Tamil ─────────────────────────────────────────────────────────
+  - source_lang: ta
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Tamil → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ta
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Tamil"
+    direction: primary
+
+  # ── English ↔ Bengali ────────────────────────────────────────────────────────
+  - source_lang: bn
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Bengali → English"
+    direction: primary
+  - source_lang: en
+    target_lang: bn
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Bengali"
+    direction: primary
+
+  # ── English ↔ Gujarati ───────────────────────────────────────────────────────
+  - source_lang: gu
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Gujarati → English"
+    direction: primary
+  - source_lang: en
+    target_lang: gu
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Gujarati"
+    direction: primary
+
+  # ── English ↔ Kannada ────────────────────────────────────────────────────────
+  - source_lang: kn
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Kannada → English"
+    direction: primary
+  - source_lang: en
+    target_lang: kn
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Kannada"
+    direction: primary
+
+  # ── English ↔ Malayalam ──────────────────────────────────────────────────────
+  - source_lang: ml
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Malayalam → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ml
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Malayalam"
+    direction: primary
+
+  # ── English ↔ Punjabi ────────────────────────────────────────────────────────
+  - source_lang: pa
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Punjabi → English"
+    direction: primary
+  - source_lang: en
+    target_lang: pa
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Punjabi"
+    direction: primary
+
+  # ── English ↔ Urdu ───────────────────────────────────────────────────────────
+  - source_lang: ur
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Urdu → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ur
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Urdu"
+    direction: primary
+
+  # ── English ↔ French ─────────────────────────────────────────────────────────
+  - source_lang: fr
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "French → English"
+    direction: primary
+  - source_lang: en
+    target_lang: fr
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → French"
+    direction: primary
+
+  # ── English ↔ Spanish ────────────────────────────────────────────────────────
+  - source_lang: es
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Spanish → English"
+    direction: primary
+  - source_lang: en
+    target_lang: es
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Spanish"
+    direction: primary
+
+  # ── English ↔ German ─────────────────────────────────────────────────────────
+  - source_lang: de
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "German → English"
+    direction: primary
+  - source_lang: en
+    target_lang: de
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → German"
+    direction: primary
+
+  # ── English ↔ Italian ────────────────────────────────────────────────────────
+  - source_lang: it
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Italian → English"
+    direction: primary
+  - source_lang: en
+    target_lang: it
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Italian"
+    direction: primary
+
+  # ── English ↔ Portuguese ─────────────────────────────────────────────────────
+  - source_lang: pt
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Portuguese → English"
+    direction: primary
+  - source_lang: en
+    target_lang: pt
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Portuguese"
+    direction: primary
+
+  # ── English ↔ Russian ────────────────────────────────────────────────────────
+  - source_lang: ru
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Russian → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ru
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Russian"
+    direction: primary
+
+  # ── English ↔ Chinese (Simplified) ──────────────────────────────────────────
+  - source_lang: zh
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Chinese → English"
+    direction: primary
+  - source_lang: en
+    target_lang: zh
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Chinese"
+    direction: primary
+
+  # ── English ↔ Japanese ───────────────────────────────────────────────────────
+  - source_lang: ja
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Japanese → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ja
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Japanese"
+    direction: primary
+
+  # ── English ↔ Korean ─────────────────────────────────────────────────────────
+  - source_lang: ko
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Korean → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ko
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Korean"
+    direction: primary
+
+  # ── English ↔ Arabic ─────────────────────────────────────────────────────────
+  - source_lang: ar
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Arabic → English"
+    direction: primary
+  - source_lang: en
+    target_lang: ar
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Arabic"
+    direction: primary
+
+  # ── English ↔ Indonesian ─────────────────────────────────────────────────────
+  - source_lang: id
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Indonesian → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: id
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Indonesian"
+    direction: secondary
+
+  # ── English ↔ Turkish ────────────────────────────────────────────────────────
+  - source_lang: tr
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Turkish → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: tr
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Turkish"
+    direction: secondary
+
+  # ── English ↔ Vietnamese ─────────────────────────────────────────────────────
+  - source_lang: vi
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Vietnamese → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: vi
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Vietnamese"
+    direction: secondary
+
+  # ── English ↔ Thai ───────────────────────────────────────────────────────────
+  - source_lang: th
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Thai → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: th
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Thai"
+    direction: secondary
+
+  # ── English ↔ Dutch ──────────────────────────────────────────────────────────
+  - source_lang: nl
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Dutch → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: nl
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Dutch"
+    direction: secondary
+
+  # ── English ↔ Polish ─────────────────────────────────────────────────────────
+  - source_lang: pl
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Polish → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: pl
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Polish"
+    direction: secondary
+
+  # ── English ↔ Ukrainian ──────────────────────────────────────────────────────
+  - source_lang: uk
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Ukrainian → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: uk
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Ukrainian"
+    direction: secondary
+
+  # ── English ↔ Persian ────────────────────────────────────────────────────────
+  - source_lang: fa
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Persian → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: fa
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Persian"
+    direction: secondary
+
+  # ── English ↔ Swedish ────────────────────────────────────────────────────────
+  - source_lang: sv
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Swedish → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: sv
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Swedish"
+    direction: secondary
+
+  # ── English ↔ Greek ──────────────────────────────────────────────────────────
+  - source_lang: el
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Greek → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: el
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Greek"
+    direction: secondary
+
+  # ── English ↔ Romanian ───────────────────────────────────────────────────────
+  - source_lang: ro
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Romanian → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: ro
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Romanian"
+    direction: secondary
+
+  # ── English ↔ Czech ──────────────────────────────────────────────────────────
+  - source_lang: cs
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Czech → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: cs
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Czech"
+    direction: secondary
+
+  # ── English ↔ Hungarian ──────────────────────────────────────────────────────
+  - source_lang: hu
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Hungarian → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: hu
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Hungarian"
+    direction: secondary
+
+  # ── English ↔ Swahili ────────────────────────────────────────────────────────
+  - source_lang: sw
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Swahili → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: sw
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Swahili"
+    direction: secondary
+
+  # ── English ↔ Hebrew ─────────────────────────────────────────────────────────
+  - source_lang: he
+    target_lang: en
+    model_key: c4ai-aya-expanse-32b
+    display_name: "Hebrew → English"
+    direction: secondary
+  - source_lang: en
+    target_lang: he
+    model_key: c4ai-aya-expanse-32b
+    display_name: "English → Hebrew"
+    direction: secondary

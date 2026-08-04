@@ -1,0 +1,70 @@
+version: "3.9"
+
+services:
+
+  # ── FastAPI Application ────────────────────────────────────────────────────
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aya_translation_app
+    ports:
+      - "8000:8000"
+    environment:
+      # Required
+      - COHERE_API_KEY=${COHERE_API_KEY}
+      # Database — uses SQLite file in the mounted volume
+      - DATABASE_URL=sqlite+aiosqlite:////data/aya_translation.db
+      - RUN_MIGRATIONS_ON_START=true
+      # Cohere
+      - COHERE_DEFAULT_MODEL=${COHERE_DEFAULT_MODEL:-aya-23-35b}
+      - COHERE_TIMEOUT_S=${COHERE_TIMEOUT_S:-8}
+      # Cache
+      - CACHE_BACKEND=${CACHE_BACKEND:-lru}
+      - CACHE_MAX_SIZE=${CACHE_MAX_SIZE:-1000}
+      - CACHE_TTL_SECONDS=${CACHE_TTL_SECONDS:-86400}
+      # Rate limiting
+      - RATE_LIMIT_RPM=${RATE_LIMIT_RPM:-60}
+      # Translation limits
+      - MAX_CHARS_PER_REQUEST=${MAX_CHARS_PER_REQUEST:-2000}
+      - MAX_BATCH_ITEMS=${MAX_BATCH_ITEMS:-50}
+      - MAX_BATCH_TOTAL_CHARS=${MAX_BATCH_TOTAL_CHARS:-15000}
+      - BATCH_CONCURRENCY=${BATCH_CONCURRENCY:-5}
+      # Retention
+      - HISTORY_RETENTION_DAYS=${HISTORY_RETENTION_DAYS:-30}
+      # API
+      - ALLOWED_ORIGINS=${ALLOWED_ORIGINS:-http://localhost:3000,http://localhost:5173}
+      # Observability
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - LOG_FORMAT=${LOG_FORMAT:-console}
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+    volumes:
+      # Persist SQLite DB between container restarts
+      - sqlite_data:/data
+      # Mount config so language pairs can be edited without rebuild
+      - ./config:/app/config:ro
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    restart: unless-stopped
+
+  # ── Optional: Redis (uncomment when CACHE_BACKEND=redis) ──────────────────
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: aya_translation_redis
+  #   ports:
+  #     - "6379:6379"
+  #   command: redis-server --maxmemory 256mb --maxmemory-policy allkeys-lru
+  #   healthcheck:
+  #     test: ["CMD", "redis-cli", "ping"]
+  #     interval: 10s
+  #     timeout: 3s
+  #     retries: 3
+  #   restart: unless-stopped
+
+volumes:
+  sqlite_data:
+    driver: local

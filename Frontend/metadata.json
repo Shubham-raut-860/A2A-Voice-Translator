@@ -1,0 +1,6 @@
+{
+  "name": "Aya Translate",
+  "description": "A premium AI translation platform powered by Cohere's Aya models.",
+  "requestFramePermissions": ["clipboard-read", "clipboard-write"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
